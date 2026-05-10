@@ -101,7 +101,7 @@ export const ProjectArchive: React.FC<ProjectArchiveProps> = ({ works }) => {
           <div className="pt-4">
             <div className="p-5 bg-white border border-gray-100 rounded-2xl flex gap-4 text-xs text-gray-400 leading-relaxed shadow-sm italic text-center justify-center">
               <ShieldCheck className="w-4 h-4 flex-shrink-0 text-gray-300" />
-              <p>보안 정책상 상세 코드는 생략되었습니다. 핵심 인터페이스 구현 역량을 확인해주세요.</p>
+              <p>보안 정책상 상세 코드 및 실제 서비스 화면은 공개하지 않으며, 일부 작업물은 캡처 이미지로 대체하였습니다.</p>
             </div>
           </div>
         </div>
