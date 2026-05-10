@@ -168,7 +168,7 @@ $(function(){
             start:"0% 100%",
             end:"bottom 50%",
             scrub:1,
-            markers:true
+            // markers:true
         },
     })
 
@@ -270,7 +270,7 @@ $(function(){
                 trigger:element,
                 start:"top 80%", //[.sc-slide의 시작지점 , 윈도우]
                 end:"bottom top",
-                markers:true
+                // markers:true
             },
             opacity:1,
             yPercent:0
