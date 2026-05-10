@@ -1,0 +1,158 @@
+body{
+    position: relative;
+    word-break: keep-all;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.58824;
+    letter-spacing: 0em;
+    font-family: "SF Pro KR","SF Pro Text","SF Pro Icons","Apple Gothic","HY Gulim","MalgunGothic","HY Dotum","Lexi Gulim","Helvetica Neue","Helvetica","Arial",sans-serif;
+    background-color: #fff;
+    color: #1d1d1f;
+    font-style: normal;
+}
+.blind{
+    position: absolute;
+    width: 1px;height: 1px;
+    overflow: hidden;
+    clip:rect(0 0 0 0);
+    margin: -1px;
+}
+.common-inner{
+    width: 1228px;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+
+.wide-inner{
+    max-width: 1706px;
+    margin: 0 auto;
+    padding: 0 50px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.narrow-inner{
+    width: 980px;
+    margin: 0 auto;
+    padding:0 50px;
+}
+
+.header .company-list .btn-search{
+    background: url('../images/globalnav_search_image__cbllq1gkias2_large.svg');
+    background-repeat: no-repeat;
+}
+.company-list .btn-kart{
+    background: url('../images/globalnav_bag_image__yzte50i47ciu_large.svg');
+    background-repeat: no-repeat;
+}
+
+.sticky-wrapper{
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+h2, h3{
+    font-family: "SF Pro KR","SF Pro Display","SF Pro Icons","Apple Gothic","HY Gulim","MalgunGothic","HY Dotum","Lexi Gulim","Helvetica Neue","Helvetica","Arial",sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-weight: 600;
+    color: #1d1d1f
+}
+
+.sticky-inner{
+    position: sticky;
+    width: 100%;
+}
+
+.desc{
+    word-break: keep-all;
+}
+
+.container .desc{
+    margin-top: 4.5%;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: .009em;
+    line-height: 1.43;
+    color: #86868b
+}
+
+.footnote-number > a{
+    font-size: 12px;
+    vertical-align: 0.7em;
+}
+.arrow-more{}
+.arrow-more::after{
+    content: '';
+    display: inline-block;
+    width: 0.35em;
+    height: 0.35em;
+    margin-left: 0.2em;
+    border-top: 1px solid #06c;
+    border-right: 1px solid #06c;
+    transform: rotate(45deg);
+    vertical-align: middle;
+    margin-top: -0.15em;
+}
+
+
+
+.wrap-control{
+    position: absolute;
+    bottom: 36px;
+    right: 42px;
+    z-index: 3;
+    pointer-events: auto;
+    transition: opacity 200ms ease-out;
+}
+.wrap-control .btn-control{
+    cursor: pointer;
+    padding: 0;
+}
+.wrap-control .btn-control::after{
+    content: '';
+    display: block;
+    width: 34px;
+    height: 34px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.wrap-control .play::after{
+    content: '';
+    background: url('../images/wplay.svg');
+}
+.wrap-control .paused::after{
+    content: '';
+    background: url('../images/wpause.svg');
+}
+
+
+.wrap-control-black{
+    position: absolute;
+    left: 32px;
+    bottom: 32px;
+    z-index: 1;
+    transition: opacity 200ms ease-out;
+}
+.wrap-control-black .btn-control{
+    cursor: pointer;
+    padding: 0;
+}
+.wrap-control-black .btn-control::after{
+    content: '';
+    display: block;
+    width: 33px;
+    height: 33px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.wrap-control-black .play::after{
+    content: '';
+    background: url('../images/play_icon__dbmv349kdb42_large.svg');
+}
+.wrap-control-black .paused::after{
+    content: '';
+    background: url('../images/pause_icon__d19cdsq3uu4i_large.svg');
+}

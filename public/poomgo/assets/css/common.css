@@ -1,0 +1,53 @@
+body{
+    position: relative;
+    min-width: 1224px;
+    font-size: 14px;
+    color: #4d5968;
+    line-height: 1;
+    font-family: 'spoqa',sans-serif;
+}
+.blind{
+    position: absolute;
+    width: 1px;height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    margin: -1px;
+}
+
+.common-inner{
+    /* width -> max-width 변경 */
+    max-width: 1224px;
+    margin: 0 auto;
+    padding: 0 50px;/* 줄였을때 붙지 않도록 */
+}
+
+
+
+/* a:hover {
+    color: #106ba3;
+} */
+
+h2.sc-title{
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 40px;
+    letter-spacing: -.5px;
+    color: #0040d1;
+}
+.text{
+    margin-top: 10px;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 75px;
+    letter-spacing: -.5px;
+    color: #242a30;
+}
+
+h3.stitle{
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 43px;
+    letter-spacing: -.5px;
+    color: #4d5968; 
+    margin-top: 70px;
+}

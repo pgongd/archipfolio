@@ -1,0 +1,112 @@
+/* 공통으로 쓰는 구역 */
+body{
+    min-width: 1190px;
+    font-size: 12px;
+    line-height: 16px;
+    color: #202020;
+    font-family: -apple-system,BlinkMacSystemFont,"Malgun Gothic","맑은 고딕",helvetica,"Apple SD Gothic Neo",sans-serif;
+}
+
+.blind{
+    position: absolute;
+    width: 1px;height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    margin: -1px;
+}
+
+.common-inner{
+    width: 1130px;margin: 0 auto;
+}
+
+.thumb-bd{
+    position: relative;
+    display: block;
+}
+.thumb-bd::after{
+    content: '';
+    position: absolute;
+    top: 0;left: 0;right: 0;bottom: 0;
+    /* background: #f00; */
+    border: 1px solid #000;
+    opacity: 0.1;
+}
+.thumb-bd img{
+    width: 100%;
+}
+.thumb-dim{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: .1;
+    filter: alpha(opacity=10);
+    background-color: #000;
+}
+
+.ico-play{
+    display: inline-block;
+    width: 24px;
+    height: 28px;
+    background-position: 0 -389px;
+    vertical-align: top;
+}
+
+.aside-area [class^=link]:hover, 
+.corp-area [class^=link]:hover, 
+[class^=link]:hover .info-area .title,
+.link-event:hover .title, .link-event:hover .dsc{
+    text-decoration: underline;
+}
+
+/* sp-bg 01 */ /* 스프라이트 이미지 불러오는 영역  */
+.header .search-area .btn-search::after,
+.header .logo::after,
+.header .service-area .link-start::after,
+.sc-news .group-issue .link-media::after,
+.sc-news .group-title .btn-set::after,
+.sc-cardnews .navi [class^=btn]::before,
+.sc-themecast .groub-title .btn-set::before,
+.sc-themecast .btn-slide::after,
+.ico-play,
+.sc-themecast .link-theme-title::after,
+.sc-themecast .btn-more-wrap .ico-more,
+.footer .notice-area .link-all::after,
+.header .search-area .ico-keyboard,
+.header .search-area .btn-arw .ico-arr,
+.header .gnb .gnb-item .ico-mail::before,
+.header .gnb .gnb-item .ico-shopping::before,
+.header .gnb .gnb-item .ico-shoppinglive::before,
+.header .gnb .gnb-item .ico-tv::before,
+.header .gnb .btn-more::after,
+.weather-area .weather-item .state-good::before,
+.header .service-area .link-junior::before,
+.header .service-area .link-bin::before,
+.sc-login .link-login::before,
+.sc-login .link-area::before,
+.sc-login .link-area .link-join:before,
+.sc-news .group-title .link-title::before,
+.sc-news .group-content .btn-slide::after,
+.sc-news .group-content .btn-slide::before{
+    background-image: url(../images/sp-bg.png);
+    background-repeat: no-repeat;
+    background-size: 457px;
+}
+
+.sc-shopcast .shop-head .link-title::before,
+.sc-shopcast .shop-head .link-title::after,
+.sc-shopcast .btn-slide::before,
+.sc-shopcast .plusdeal-title .link-title::before,
+.sc-shopcast .ic-one-plus,
+.sc-shopcast .deal_thumb .thumb-box+.thumb-box::before{
+    background-image: url(../images/sp-shop.png);
+    background-repeat: no-repeat;
+    background-size: 107px 101px;
+}
+
+.sc-themecast .link-add-item .add-mark-area button::before{
+    background-image: url(../images/sp-ad.png);
+    background-repeat: no-repeat;
+    background-size: 78px 72px;
+}

@@ -1,0 +1,551 @@
+@import './reset.css';
+@import './common.css';
+
+/* 헤더, 푸터 구성 */
+
+.header{}
+.header .logo-area{
+    border-bottom: 1px solid #e4e8eb;
+}
+.header .logo-area .common-inner{
+    position: relative;
+    height: 160px;
+}
+
+.header .logo{
+    position: absolute;
+    top: 50%;
+    left: -9px;
+    margin-top: -32px;
+}
+
+.header .logo::after{
+    content: '';
+    display: block;
+    width: 222px;height: 52px;
+    background-position: 0 -158px;
+}
+.header .logo a{display: block;height: 100%;}
+
+.header .search-area{
+    position: absolute;
+    top: 50%;
+    left: 238px;
+    margin-top: -28px;
+}
+.header .search-area .btn-keyboard{
+    position: absolute;
+    top: 0;
+    right: 84px;
+    bottom: 0;
+    width: 36px;
+    z-index: 400;
+}
+.header .search-area .ico-keyboard{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: inline-block;
+    width: 20px;
+    height: 12px;
+    background-position: -420px -402px;
+    vertical-align: top;
+    margin: -6px 0 0 -10px;
+}
+.header .btn-keyboard:hover .ico-keyboard{
+    display: inline-block;
+    width: 20px;
+    height: 12px;
+    background-position: -206px -389px;
+    vertical-align: top;
+}
+.header .search-area .wrap{
+    position: relative;
+    width: 582px;
+    height: 52px;
+    border: 2px solid #19ce60;
+    -webkit-border-radius: 2px;
+    border-radius: 2px;
+}
+.header .search-area .input-search{
+    width: 444px;
+    height: 24px;
+    padding: 13px 15px;
+    margin: 1px;
+    background-color: #fff;
+    font-size: 18px;
+    line-height: 24px;
+    color: #000;
+    font-weight: 700;
+    outline: 0;
+}
+.header .search-area .btn-arw{
+    position: absolute;
+    top: 0;
+    right: 64px;
+    bottom: 0;
+    width: 22px;
+}
+.header .search-area .btn-arw .ico-arr{
+    position: absolute;
+    top: 50%;left: 50%;
+    transform: translate(-50%, -50%);
+    display: inline-block;
+    width: 10px;
+    height: 5px;
+    background-position: -408px -100px;
+    vertical-align: top;
+}
+.header .search-area .btn-search{
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 56px;
+    background-color: #19ce60;
+    cursor: pointer;
+}
+
+.header .search-area .btn-search::after{
+    content: '';
+    width: 22px;
+    height: 22px;
+    display: inline-block;
+    background-position: -420px 0;
+    vertical-align: top; /* inline-block를 쓰면 반드시 vertical-align:top을 써줘야 한다. */
+}
+
+.header .promotion-area{
+    position: absolute;
+    top: 53px;
+    right: 50%;
+    margin-right: -564px;
+}
+.header .promotion-area .link-promotion > img{
+    width: 225px;height: 56px;
+}
+
+.header .service-area{
+    position: absolute;
+    top: 12px;
+    right: 0px;
+}
+.header .service-area .link-start{
+    float: left;
+    font-size: 11px;
+    color: #404040;
+}
+.header .service-area .link-start:hover{
+    text-decoration: underline;
+}
+.header .service-area .link-start::after{
+    content: '';
+    display: inline-block;/* block로 주면 한줄 다 차지하니까 inline-block로 준다. */
+    width: 26px;height: 26px;
+    background-position: -308px -345px;
+    vertical-align: top;
+    margin: -3px 0 0 3px;
+}
+.header .service-area .link-junior{float: left;}
+.header .service-area .link-junior::before{
+    content: '';
+    display: inline-block;
+    width: 60px;
+    height: 10px;
+    background-position: -262px -330px;
+    vertical-align: top;
+    margin: 3px;
+}
+.header .service-area .link-bin{float: left;margin-left: 6px;}
+.header .service-area .link-bin::before{
+    content: '';
+    display: inline-block;
+    width: 34px;
+    height: 11px;
+    background-position: -369px -299px;
+    vertical-align: top;
+    margin: 3px 3px 2px;
+}
+.header .service-area .bar{
+    float: left;
+    width: 1px;height: 10px;
+    background: #e4e8eb;
+    margin: 3px 7px;
+}
+
+.header .gnb-area{
+    position: relative;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 12%);
+}
+
+.header .gnb-area .common-inner{
+    position: relative;
+}
+.header .gnb-area .common-inner::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+.header .gnb{float: left; overflow: hidden;}
+.header .gnb .gnb-list{
+    float: left;
+    padding: 11px 0;
+}
+.header .gnb .gnb-list::after{
+    content: '';
+    clear: both;
+    display: block;
+}
+.header .gnb .gnb-item{float: left;}
+.header .gnb .gnb-item + .gnb-item{margin-left: 12px;}
+.header .gnb .gnb-item >a{
+    font-size: 15px;font-weight: bold;line-height: 30px;
+    color: #19ce60;
+}
+.header .gnb .gnb-item .ico-mail::before{
+    content: '';
+    display: inline-block;
+    width: 21px;
+    height: 21px;
+    background-position: -420px -73px;
+    vertical-align: top;
+    margin: 3px 9px 0 0;
+}
+.header .gnb .gnb-item .ico-shop{
+    display: block;
+    padding: 5px 0;
+}
+.header .gnb .gnb-item .ico-shopping::before{
+    width: 24px;
+    height: 20px;
+    background-position: -154px -389px;
+    vertical-align: top;
+    content: '';
+    display: block;
+}
+.header .gnb .gnb-item .ico-shoppinglive::before{
+    display: inline-block;
+    width: 54px;
+    height: 20px;
+    background-position: -202px -299px;
+    vertical-align: top;
+    content: '';
+    display: block;
+}
+.header .weather-area{float: right;}
+
+.container{
+    width: 1130px;margin: 0 auto;
+    padding: 20px 30px;
+}
+
+.container::after{
+    content: '';
+    clear: both;
+    display: block;
+}
+.header .gnb .gnb-item .ico-tv::before{
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 14px;
+    background-position: -444px -49px;
+    vertical-align: top;
+    margin: 9px 2px 0 0;
+}
+
+.header .gnb .gnb-item{float: left;}
+.header .gnb .gnb-item + .gnb-item{margin-left: 12px;}
+
+.header .gnb .nav-list{
+    float: left;
+    font-size: 15px;
+    line-height: 30px;
+    font-weight: 700;
+    color: #000;
+    letter-spacing: -.3px;
+    padding: 11px 0;
+    margin-left: 12px;
+}
+.header .gnb .nav-item{
+    float: left;
+}
+.header .gnb .nav-item + .nav-item{margin-right: 12px;}
+.header .gnb .link-nav{
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 30px;
+}
+
+.header .gnb .btn-more{
+    display: block;
+    float: left;
+    margin-left: 17px;
+    font-size: 13px;
+    line-height: 30px;
+    color: #202020;
+    text-align: right;
+    margin: 11px 0;
+}
+.header .gnb .btn-more::after{
+    display: inline-block;
+    width: 11px;
+    height: 7px;
+    background-position: -444px -339px;
+    vertical-align: top;
+    content: '';
+    margin-left: 7px;
+    vertical-align: 2px;
+}
+
+/* weather-area */
+.weather-area{
+    position: absolute;
+    top: 0;
+    right: 0px;
+    bottom: 0;
+    overflow: hidden;
+    max-width: 270px;
+    height: 52px;
+    text-align: right;
+}
+.weather-area .link-weather{
+    overflow: hidden;
+    display: inline-block;
+    max-width: 100%;
+    padding: 17px 0 16px;
+    line-height: 18px;
+    white-space: nowrap;
+    vertical-align: top;
+}
+.weather-area .weather-list{
+    overflow: hidden;
+    float: left;
+}
+.weather-area .weather-item{
+    float: left;
+    color: #505050;
+}
+.weather-area .weather-item .state{
+    margin-left: 7px;
+    font-size: 13px;
+    color: #202020;
+}
+.weather-area .weather-item .state-good::before{
+    content: '';
+    display: inline-block;
+    margin-right: 6px;
+    width: 18px;
+    height: 18px;
+    background-position: -420px -286px;
+    vertical-align: top;
+}
+.weather-area .weather-item+.weather-item::before{
+    content: '';
+    display: inline-block;
+    width: 1px;
+    height: 12px;
+    background-color: #e4e8eb;
+    margin: 0 10px;
+    vertical-align: -1px;
+}
+.weather-area .location{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: block;
+    padding-left: 9px;
+    color: grey;
+    text-align: right;
+}
+
+
+
+/* footer */
+.footer{
+    background-color: #fafbfc;
+    border-top: 1px solid #e4e8eb;
+}
+.footer-inner{
+    width: 1130px;
+    padding: 0 30px 92px;
+    margin: 0 auto;
+}
+.footer-banner-area{
+    overflow: hidden;
+    padding: 24px 0;
+    border-bottom: 1px solid #e4e8eb;
+}
+.footer-banner-area .banner{
+    position: relative;
+    width: 350px;
+    height: 86px;
+}
+.footer-banner-area .banner-left{float: left;}
+.footer-banner-area .banner-center{float: left;margin-left: 40px;}
+.footer-banner-area .banner-right{float: left;margin-left: 40px;}
+.footer-banner-area .link-banner{
+    display: block;overflow: hidden;
+}
+.footer-banner-area .link-banner .thumb-box {
+    overflow: hidden;
+    position: relative;
+    float: left;
+    width: 160px;
+    height: 86px;
+}
+.footer-banner-area .link-banner .info-area{
+    overflow: hidden;
+    height: 86px;
+    padding: 2px 2px 0 16px;
+    font-size: 12px;
+    line-height: 1.25;
+    box-sizing: border-box;
+    text-align: left;
+}
+.footer-banner-area .link-banner .subtitle{
+    display: block;
+    overflow: hidden;
+    font-weight: 700;
+    letter-spacing: -0.25px;
+    color: #58c464;
+    white-space: nowrap;
+}
+.footer-banner-area .link-banner .title{
+    display: block;
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.26px;
+    color: #242424;
+    white-space: nowrap;
+}
+.footer-banner-area .link-banner .desc {
+    margin-top: 8px;
+    overflow: hidden;
+    line-height: 18px;
+    letter-spacing: -0.25px;
+    color: #424242;
+    white-space: nowrap;
+}
+.footer .notice-area{
+    overflow: hidden;
+    padding: 16px 0 15px;
+    border-bottom: 1px solid #e4e8eb;
+}
+.footer .notice-area .link-notice{
+    float: left;
+    margin-right: 13px;
+    color: #202020;
+    font-weight: bold;
+}
+.footer .notice-area .link-all{
+    float: right;
+    font-weight: 700;
+    color: #202020;
+}
+.footer .notice-area .link-all::after{
+    display: inline-block;
+    width: 8px;
+    height: 12px;
+    background-position: -444px -268px;
+    vertical-align: top;
+    content: '';
+    margin-left: 10px;
+    vertical-align: -2px;
+}
+.footer .aside-area{
+    overflow: hidden;
+    border-bottom: 1px solid #e4e8eb;
+}
+.footer .partner-box-wrap{
+    float: left;
+    width: 780px;
+    padding: 20px 0;
+}
+.footer .partner-box{
+    overflow: hidden;
+}
+.footer .partner-box .title{
+    float: left;
+    width: 87px;
+    font-weight: bold;
+}
+.footer .partner-box .link-partner{
+    float: left;
+    color: #777;
+}
+.footer .partner-box .bar {
+    float: left;
+    width: 1px;
+    height: 11px;
+    background: #e4e8eb;
+    margin: 3px 8px;
+    vertical-align: -1px;
+}
+.footer .partner-box + .partner-box {
+    margin-top: 9px;
+}
+
+.footer .service-box-wrap{
+    overflow: hidden;
+    float: right;
+    width: 350px;
+    padding: 28px 0;
+}
+.footer .service-box+.service-box {
+    margin-left: 50px;
+}
+.footer .service-box{
+    overflow: hidden;
+    float: left;
+    max-width: 150px;
+}
+.footer .service-box .link-service-logo{
+    float: right;
+}
+.footer .service-box .link-service-logo > img{
+    width: 48px;height: 48px;
+}
+.footer .service-box .info-area{
+    overflow: hidden;
+    margin-right: 12px;
+}
+.footer .service-box .info-area > .link-go, .footer .service-box .info-area > .title{
+    display: block;
+    float: left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding-top: 2px;
+}
+.footer .service-box .info-area .link-go{color: grey;}
+.footer .corp-area{
+    overflow: hidden;
+    padding-top: 25px;
+}
+.footer .corp-list{
+    overflow: hidden;
+    float: left;
+    margin-right: 13px;
+}
+.footer .corp-item{
+    float: left;
+    color: #777;
+}
+.footer .corp-item + .corp-item::before{
+    content: "";
+    display: inline-block;
+    width: 1px;
+    height: 11px;
+    margin: 0 8px;
+    background-color: #e4e8eb;
+    vertical-align: -1px;
+}
+.footer .addr{
+    float: left;
+    color: #202020;
+    font-weight: 700;
+}

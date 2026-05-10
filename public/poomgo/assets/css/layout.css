@@ -1,0 +1,208 @@
+/* 순서 */
+@import url( './font.css');
+@import url( './reset.css');
+@import url( './common.css');
+
+/* header */
+header{
+    position: fixed;
+    top: 0;left: 0;
+    width: 100%;
+    z-index: 999;
+    transition: background 0.5s;
+}
+header .common-inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header .gnb-area{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .gnb-list{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    left: 12px;
+}
+header .gnb-items{
+    position: relative;
+}
+header .link-gnb{
+    display: block;
+    color: #fff;
+    width: 120px;
+    height: 100px;
+    line-height: 100px;
+    font-size: 16px;
+}
+header .gnb-items .sub-list{
+    display: none;
+    position: absolute;
+    width: 200px;
+    left: -12px;
+    border-radius: 0 0 10px 10px;
+    background: rgba(36,42,48,.8);
+    color: #fff;
+}
+header .subon:hover .sub-list{display: block;overflow: hidden;}
+header .subon .link-gnb::before{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -12px;
+    display: block;
+    width: 0;
+    height: 3px;
+    background: #fff;
+}
+header .subon:hover .link-gnb::before{
+    width: 100px;
+    transition: width 0.3s ease 0s;
+}
+header .gnb-area .link-sub{
+    display: block;
+    padding-left: 25px;
+    height: 56px;
+    line-height: 56px;
+    font-size: 16px;
+    font-family: Spoqa Han Sans Neo,sans-serif;
+}
+header .gnb-area .link-sub:hover{
+    background: rgba(36, 42, 48,.6);
+}
+header .link-estimate{
+    display: block;
+    width: 129px;
+    height: 39px;
+    border-radius: 30px;
+    margin-left: 143px;
+    text-align: center;
+    letter-spacing: -.3px;
+    background: #0040d1;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 39px;
+}
+
+.header.bg-white{
+    background: #fff;
+}
+.header.bg-white .link-gnb{color: #4d5968;}
+
+.header.bg-white .subon:hover .link-gnb::before{
+    width: 100px;
+    transition: width 0.3s ease 0s;
+}
+.header.bg-white .subon .link-gnb::before{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -12px;
+    display: block;
+    width: 0;
+    height: 3px;
+    background: #0040d1;
+    z-index: 9999;
+}
+header.bg-white .gnb-items .sub-list {
+    border-radius: 0 0 10px 10px;
+    background: #fff;
+    box-shadow: 0 4px 20px 6px hsl(0deg 0% 72% / 15%);
+}
+.header.bg-white{}
+.header.bg-white .gnb-area .link-sub{
+    color:#4d5968;
+}
+.header.bg-white .gnb-area .link-sub:hover{
+    background: #f4f8ff;
+}
+
+
+
+
+.footer{
+    position: relative;
+    padding-top: 40px;
+    border-top: 1px solid #ebeef1;
+    background: #fff;
+    z-index: 2;
+}
+.footer .common-inner{}
+.footer .sitemap-area{}
+.footer .sitemap-list{
+    display: flex;
+    justify-content: space-between;
+}
+.footer .sitemap-area{
+    margin-bottom: 40px;
+}
+.footer .sitemap-area h3{
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: -.3px;
+    color: #4d5968;
+}
+.footer .sitemap-area .sub-list{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.footer .sitemap-area .link-sub{
+    margin-top: 12px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: -.3px;
+    color: #4d5968;
+}
+.footer .sitemap-area .link-sub + .link-sub{
+    margin-top: 16px;
+}
+.footer .address-area{
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ebeef1;
+    font-family: Spoqa Han Sans Neo;
+    font-size: 12px;
+    color: #8e9daa;
+    padding: 24px 0 90px;
+}
+.footer .address{
+    line-height: 19px;
+}
+.footer .address .bar{
+    display: inline-block;
+    width: 1.5px;
+    height: 12px;
+    margin: 0 4px;
+    background: #8e9daa;
+    vertical-align: -1px;
+}
+.footer .sns-wrap{
+    display: flex;
+}
+.footer .sns-link{
+    display: block;
+    width: 40px;
+    height: 40px;
+}
+.footer .ic-youtube{
+    background: url(../images/youtube.svg) no-repeat;
+}
+.footer .ic-blog{
+    background: url(../images/blog.svg) no-repeat;
+}
+.footer .ic-facebook{
+    background: url(../images/facebook.svg) no-repeat;
+}
+.footer .ic-insta{
+    background: url(../images/instagram.svg) no-repeat;
+}
+.footer .sns-link + .sns-link{
+    margin-left: 24px;
+}

@@ -1,0 +1,11 @@
+/* woff -> 20%압축 woff2 */
+@font-face {
+    font-family: 'spoqa';
+    src: url(../fonts/SpoqaHanSansNeo-Regular.woff2) format('woff2');
+    font-weight: 400;
+}
+@font-face {
+    font-family: 'spoqa';
+    src: url(../fonts/SpoqaHanSansNeo-Bold.woff2) format('woff2');
+    font-weight: 700;
+}
