@@ -23,7 +23,7 @@ const LIVE_PROJECTS: LiveProject[] = [
     tags: ["HTML", "CSS", "JavaScript"],
     description: "물류·커머스 플랫폼 품고의 메인 페이지를 기반으로 제작한 클론 코딩 프로젝트로, 브랜드 중심의 레이아웃 구성과 다양한 콘텐츠 섹션 인터페이스를 구현했습니다.",
     contribution: "퍼블리싱 100%",
-    link: "#",
+    link: "/poomgo/index.html",
   },
   {
     id: "l3",
@@ -31,7 +31,7 @@ const LIVE_PROJECTS: LiveProject[] = [
     tags: ["HTML", "CSS", "JavaScript"],
     description: "NAVER 메인 페이지의 복합 콘텐츠 구조와 반응형 레이아웃을 구현한 클론 코딩 프로젝트로, 다양한 정보 영역 구성과 동적인 UI 배치 구현에 집중했습니다.",
     contribution: "퍼블리싱 100%",
-    link: "#",
+    link: "/naver/index.html",
   }
 ];
 
